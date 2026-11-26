@@ -71,6 +71,10 @@ Missing descriptions, invalid dates, or future dates hold new items as drafts fo
 
 Run a check from `/admin` → **Sync status**. The dashboard reports the outcome and each source's last successful check. A private database lock prevents concurrent checks and expires after 15 minutes if a process is interrupted. The latest 100 sync runs are retained.
 
+## Deploy to Cloudflare Workers
+
+Use the complete [Cloudflare deployment guide](CLOUDFLARE.md). The Worker is named `fesco-bill`; in Cloudflare Workers Builds set **Build command** to `npm run build:cloudflare`, **Deploy command** to `npm run deploy`, and **NODE_VERSION** to `24`. Add the public SEO settings at build time and the Supabase/private secrets at runtime as documented. The OpenNext adapter preserves the dynamic website, multilingual proxy, backend APIs, image optimization and six-hour scheduled feed sync.
+
 ## Deploy to Vercel and connect your domain
 
 1. Upload the project to your own Git repository and import it into Vercel as a **Next.js** project. Use the project root, `npm run build`, and Node 24.

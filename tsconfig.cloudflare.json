@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["open-next.config.ts"],
+  "exclude": ["node_modules", ".next", ".next-integration", ".open-next"],
+  "compilerOptions": { "incremental": false }
+}
