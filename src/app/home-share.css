@@ -1,0 +1,59 @@
+/* A centred bill lookup with a separate, responsive public-page share rail. */
+.hero .hero-layout{display:flex;flex-direction:column;align-items:center;gap:28px}
+.hero{padding-block:40px 48px}
+.hero .hero-copy{max-width:760px;text-align:center}
+.hero .hero-copy h1{font-size:clamp(2rem,3.4vw,3.125rem);line-height:1.2}
+.hero .hero-copy h1>span{display:inline}
+.hero .hero-intro{max-width:60ch;margin:16px auto 0;font-size:1rem;line-height:1.8}
+.hero .bill-card{width:100%;max-width:660px;text-align:start}
+.hero .bill-card-heading{justify-content:center;text-align:center}
+.bill-check-stage{position:relative;width:100%;max-width:660px;direction:ltr}
+html[lang=ur] .bill-check-stage .bill-card{direction:rtl}
+.bill-check-stage .social-share-anchor{position:absolute;top:0;left:calc(50% - 50vw + 12px);height:0;padding:0;background:transparent}
+.bill-check-stage .social-share{position:relative;top:0;left:0;display:block}
+.bill-check-stage .social-share-buttons{flex-direction:column;width:58px;padding:6px;gap:5px;border:1px solid var(--line);background:white}
+.bill-check-stage .social-share-buttons .share-main{flex-direction:column;gap:3px;font-size:.6875rem}
+.bill-check-stage .share-feedback{position:absolute;top:0;left:66px}
+.hero .hero-benefits{justify-content:center;margin-top:0;text-align:center;gap:10px 24px}
+.hero .hero-benefits span{display:block}
+.social-share-anchor{position:relative;z-index:10;height:0;direction:ltr}
+.social-share{position:absolute;top:72px;left:12px}
+.social-share-buttons{display:flex;flex-direction:column;gap:5px;width:58px;padding:6px;background:white;border:1px solid var(--line);border-radius:9px}
+.social-share-buttons>a,.social-share-buttons>button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:9px;border:0;border-radius:5px;background:var(--brand-gradient);color:white}
+.social-share-buttons>a:hover,.social-share-buttons>button:hover{background:var(--accent-dark)}
+.social-share-buttons svg{display:block;width:22px;height:22px}
+.social-share-buttons img{display:block;width:24px;height:24px;object-fit:contain}
+.social-share-buttons .social-whatsapp{background:#25d366}
+.social-share-buttons .social-facebook{background:#1877f2}
+.social-share-buttons .social-x{background:#000}
+.social-share-buttons .social-whatsapp:hover{background:#1a9c4b}
+.social-share-buttons .social-facebook:hover{background:#0866cc}
+.social-share-buttons .social-x:hover{background:#272727}
+.social-share-buttons .share-main{flex-direction:column;gap:3px;font-size:.6875rem;line-height:1.3}
+.share-feedback{position:absolute;top:0;left:66px;width:240px;padding:12px;background:white;border:1px solid var(--line);border-radius:8px;font-size:.8125rem;direction:inherit}
+.share-feedback input{display:block;width:100%;margin-top:8px;padding:8px;border:1px solid var(--line);color:var(--ink);direction:ltr}
+html[lang=ur] .hero .hero-copy h1{font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.5}
+html[lang=ur] .hero .hero-layout{gap:28px}
+html[lang=ur] .share-feedback{direction:rtl}
+@media(max-width:1319px){
+  .social-share-anchor{height:auto;padding:24px 24px 12px;background:var(--paper)}
+  .social-share{position:relative;top:auto;left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .social-share-buttons{flex-direction:row;width:fit-content;gap:6px;padding:0;border:0;background:transparent}
+  .social-share-buttons .share-main{flex-direction:row;gap:6px;font-size:.75rem}
+  .share-feedback{position:static;width:240px;max-width:100%}
+}
+@media(max-width:540px){
+  .social-share-anchor{padding-inline:18px}
+  .hero{padding-block:24px 36px}
+  .hero .hero-intro{font-size:.9375rem}
+  .hero .hero-layout{gap:24px}
+  .hero .hero-benefits{font-size:.75rem;gap:8px 16px}
+}
+@media(max-width:899px){
+  .bill-check-stage .social-share-anchor{position:relative;top:auto;left:calc(50% - 50vw + 18px);width:calc(100vw - 36px);height:auto;margin-bottom:16px}
+  .bill-check-stage .social-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .bill-check-stage .social-share-buttons{flex-direction:row;width:fit-content;padding:0;border:0;background:transparent}
+  .bill-check-stage .social-share-buttons .share-main{flex-direction:row;gap:6px;font-size:.75rem}
+  .bill-check-stage .share-feedback{position:static}
+}
+@media print{.social-share-anchor{display:none!important}}

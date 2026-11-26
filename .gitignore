@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+.npm-cache/
+.local-cache/
+.next-integration/
+playwright-report/
+test-results/
+*.tsbuildinfo
+coverage/

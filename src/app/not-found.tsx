@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound() { return <main className="container error-page" id="main"><h1>That page could not be found.</h1><p>The link may have changed. Return to the bill guide to find what you need.</p><p lang="ur" dir="rtl">یہ صفحہ نہیں ملا۔ رہنمائی کے لیے ہوم پیج کھولیں۔</p><Link className="button primary" href="/en">Home</Link> <Link className="button secondary" href="/ur">اردو ہوم</Link></main>; }
